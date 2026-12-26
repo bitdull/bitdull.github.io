@@ -6,8 +6,8 @@ Documentation is built and published by each project's repository, not by this
 repository. GitHub Pages serves those sites beneath the organisation's custom
 domain, for example `/httpsign/`.
 
-The landing page uses the shared [Bitdull branding](https://nsmith.net/bitdull/main.css)
-and [logo](https://nsmith.net/bitdull/logo.svg).
+The landing page and project documentation sites share the [Bitdull branding](main.css)
+and [logo](logo.svg), hosted at the root of `docs.bitdull.org`.
 
 ## Pages configuration
 

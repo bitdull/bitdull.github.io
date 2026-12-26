@@ -1,0 +1,42 @@
+/* Bitdull — shared documentation branding for Furo. */
+:root {
+    --bitdull-green: #023B2D;
+    --bitdull-green-light: #21664f;
+    --bitdull-green-dark-mode: #8bc5a9;
+    --bitdull-cream: #F8EDDE;
+}
+
+/* Light mode, including the default theme. */
+body {
+    --color-brand-primary: var(--bitdull-green);
+    --color-brand-content: var(--bitdull-green-light);
+    --color-brand-visited: #9714CC;
+}
+
+/* Explicit dark mode. */
+body[data-theme="dark"] {
+    --color-brand-primary: var(--bitdull-green-dark-mode);
+    --color-brand-content: var(--bitdull-green-dark-mode);
+}
+
+/* Automatic theme selection follows the user's system preference. */
+@media (prefers-color-scheme: dark) {
+    body:not([data-theme="light"]) {
+        --color-brand-primary: var(--bitdull-green-dark-mode);
+        --color-brand-content: var(--bitdull-green-dark-mode);
+    }
+}
+
+/* Keep the sidebar logo compact and centred. */
+.sidebar-logo {
+    display: block;
+    width: 96px;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+}
+
+/* Centre the project name and version beneath the logo. */
+.sidebar-brand-text {
+    text-align: center;
+}
