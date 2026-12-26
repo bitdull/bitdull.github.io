@@ -15,3 +15,10 @@ Publish from the root of the `main` branch. The custom domain is
 `docs.bitdull.org`; configure it in repository Pages settings and verify the
 domain in the organisation's Pages settings. The DNS CNAME record for `docs`
 points to `bitdull.github.io`.
+
+## Licence
+
+Copyright © 2026 Neil Smith.
+
+The material in this repository is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) licence.
+Documentation published by individual project repositories remains subject to those projects' respective licences.
