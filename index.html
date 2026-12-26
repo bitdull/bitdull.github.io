@@ -45,6 +45,7 @@
         a { color: var(--link); text-underline-offset: 0.16em; }
         a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
         .project { padding: 1.25rem 0; border-block: 1px solid var(--border); }
+        .project + .project { border-top: 0; }
         footer { border-top: 1px solid var(--border); margin-top: 3rem; padding-top: 1rem; font-size: 0.9rem; }
         footer a { margin-right: 1rem; }
     </style>
@@ -60,6 +61,11 @@
                 <h2><a href="/httpsign/">httpsign</a></h2>
                 <p>HTTP Message Signatures (RFC 9421) for Python.</p>
                 <a href="https://github.com/bitdull/httpsign">Source code</a>
+            </article>
+            <article class="project">
+                <h2><a href="/pyjwt-kms/">pyjwt-kms</a></h2>
+                <p>Sign JWTs with PyJWT using asymmetric keys held in cloud key management services.</p>
+                <a href="https://github.com/bitdull/pyjwt-kms">Source code</a>
             </article>
         </section>
         <footer>
