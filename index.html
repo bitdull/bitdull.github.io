@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Documentation for Bitdull's open-source projects.">
+    <title>Bitdull documentation</title>
+    <link rel="icon" type="image/svg+xml" href="https://nsmith.net/bitdull/logo.svg">
+    <link rel="stylesheet" href="https://nsmith.net/bitdull/main.css">
+    <style>
+        :root {
+            color-scheme: light dark;
+            --page: #fffdfa;
+            --text: #16342a;
+            --muted: #4c6259;
+            --border: #d9e2dc;
+            --link: var(--bitdull-green, #023B2D);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --page: #141917;
+                --text: #F8EDDE;
+                --muted: #b0beb5;
+                --border: #34443b;
+                --link: var(--bitdull-green-dark-mode, #8bc5a9);
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--page);
+            color: var(--text);
+            font: 1rem/1.6 system-ui, sans-serif;
+        }
+        main {
+            max-width: 44rem;
+            margin: 0 auto;
+            padding: clamp(2rem, 7vw, 5rem) 1.5rem;
+        }
+        header { margin-bottom: 3rem; }
+        .logo { display: block; width: 96px; height: auto; }
+        h1 { font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.15; margin: 1rem 0 0; }
+        h2 { font-size: 1.4rem; margin: 0 0 0.25rem; }
+        p { margin: 0.25rem 0 0.75rem; color: var(--muted); }
+        a { color: var(--link); text-underline-offset: 0.16em; }
+        a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+        .project { padding: 1.25rem 0; border-block: 1px solid var(--border); }
+        footer { border-top: 1px solid var(--border); margin-top: 3rem; padding-top: 1rem; font-size: 0.9rem; }
+        footer a { margin-right: 1rem; }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <img class="logo" src="https://nsmith.net/bitdull/logo.svg" width="96" height="96" alt="">
+            <h1>Bitdull documentation</h1>
+        </header>
+        <section aria-label="Projects">
+            <article class="project">
+                <h2><a href="/httpsign/">httpsign</a></h2>
+                <p>HTTP Message Signatures (RFC 9421) for Python.</p>
+                <a href="https://github.com/bitdull/httpsign">Source code</a>
+            </article>
+        </section>
+        <footer>
+            <a href="https://github.com/bitdull">Bitdull on GitHub</a>
+            <a href="https://nsmith.net/">Neil Smith</a>
+        </footer>
+    </main>
+</body>
+</html>
