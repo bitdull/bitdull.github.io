@@ -16,6 +16,16 @@ Publish from the root of the `main` branch. The custom domain is
 domain in the organisation's Pages settings. The DNS CNAME record for `docs`
 points to `bitdull.github.io`.
 
+## Discovery files
+
+The root [robots.txt](robots.txt) permits crawling and points to the
+[sitemap index](sitemap.xml). The index references the homepage sitemap and each
+project's own sitemap, generated automatically by its Sphinx HTML build.
+[llms.txt](llms.txt) provides a concise documentation index for AI tools.
+
+When adding a project, update `index.html`, `sitemap.xml` and `llms.txt`,
+and ensure the project's documentation build publishes a `sitemap.xml`.
+
 ## Licence
 
 Copyright © 2026 Neil Smith.
