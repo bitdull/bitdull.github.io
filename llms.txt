@@ -1,0 +1,15 @@
+# Bitdull
+
+> Documentation for Bitdull's open-source Python projects.
+
+## Projects
+
+- [httpsign](https://docs.bitdull.org/httpsign/): HTTP Message Signatures (RFC 9421) for Python.
+- [pyjwt-kms](https://docs.bitdull.org/pyjwt-kms/): Sign JWTs with PyJWT using asymmetric keys held in cloud key management services.
+- [ocsf-json-schema](https://docs.bitdull.org/ocsf-json-schema/): Generate JSON Schema for Open Cybersecurity Schema Framework (OCSF) events and objects locally in Python.
+- [mldsa-mu](https://docs.bitdull.org/mldsa-mu-py/): Compute external μ (mu) for ML-DSA (FIPS 204) in Python, without runtime dependencies.
+
+## Optional
+
+- [Bitdull on GitHub](https://github.com/bitdull): Source repositories and issue trackers.
+- [Documentation sitemap](https://docs.bitdull.org/sitemap.xml): Sitemap index covering all project documentation.
