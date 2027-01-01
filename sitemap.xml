@@ -15,4 +15,7 @@
   <sitemap>
     <loc>https://docs.bitdull.org/mldsa-mu-py/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://docs.bitdull.org/yet-another-flask-session/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
