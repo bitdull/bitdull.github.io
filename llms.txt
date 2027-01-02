@@ -9,6 +9,7 @@
 - [ocsf-json-schema](https://docs.bitdull.org/ocsf-json-schema/): Generate JSON Schema for Open Cybersecurity Schema Framework (OCSF) events and objects locally in Python.
 - [mldsa-mu](https://docs.bitdull.org/mldsa-mu-py/): Compute external μ (mu) for ML-DSA (FIPS 204) in Python, without runtime dependencies.
 - [yet-another-flask-session](https://docs.bitdull.org/yet-another-flask-session/): Server-side Flask sessions backed by Redis or Amazon DynamoDB.
+- [yet-another-flask-csrf](https://docs.bitdull.org/yet-another-flask-csrf/): Session-backed CSRF protection for Flask without an additional signing secret.
 
 ## Optional
 
